@@ -1,5 +1,7 @@
 # Hydromancer MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-joshavenue-hydromancer-mcp-dcbe9bd4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-joshavenue-hydromancer-mcp-dcbe9bd4)
+
 Ask your AI about Hyperliquid in plain English, using live data from the [Hydromancer API](https://hydromancer.xyz).
 
 > **Disclosure:** this package is maintained by the Hydromancer team. You need a Hydromancer API key to use it.
